@@ -1,0 +1,51 @@
+@use './styles/_variable.scss' as *;
+
+#root {
+  max-width: 1240px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+header {
+  height: 80px;
+  margin-bottom: 44px;
+}
+
+
+.logo {
+  width: 91px;
+  height: 20px;
+  color: var(--cl-logo);
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 30px;
+  align-items: center;
+}
+
+
+@include respond($mobile){
+  #root {
+    max-width: 280px;
+  }
+}
+
+@include respond($tablet){
+  #root {
+    max-width: 728px;
+  }
+}
+
+
+@include respond($laptop) {
+  #root {
+    max-width: 1240px;
+  }
+}
+
+@include respond($desktop){
+  #root {
+    max-width: 1240px;
+  }
+}
