@@ -210,6 +210,10 @@
     align-items: center;
     gap: 12px;
 
+     span{
+        color: var(--cl-dot-span-pagination);
+      }
+
     button {
       position: relative;
       background: transparent;
