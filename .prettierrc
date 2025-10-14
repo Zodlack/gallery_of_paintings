@@ -1,6 +1,6 @@
 {
-  "semi": true,       // ставить точку с запятой в конце строки
-  "tabWidth": 2,      // использовать 2 пробела для отступов
-  "singleQuote": true, // использовать одинарные кавычки
-  "trailingComma": "all" // добавлять запятую в конце объектов/массивов
+  "semi": true,
+  "tabWidth": 2,
+  "singleQuote": true,
+  "trailingComma": "all"
 }
