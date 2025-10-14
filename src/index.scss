@@ -1,0 +1,27 @@
+@import './styles/variable.css';
+@import './styles/_variable.scss';
+@import './styles/fonts.scss';
+
+
+:root {
+  font-family: 'Inter', sans-serif;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+select,
+textarea,
+body {
+  background-color: var(--color-bg);
+  font-family:inherit;
+  transition: background-color var(--transition), color var(--transition);
+  margin: 0;
+  padding: 0;
+}

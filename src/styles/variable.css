@@ -1,0 +1,56 @@
+/* цвета, темы */
+:root {
+  --transition: 0.3s ease;
+
+  /* Светлая тема по умолчанию */
+  --cl-logo: #575757;
+  --color-bg: #ffffff;
+  --color-input-bg: #ffffff;
+  --color-input-text:#575757;
+  --cl-search-input: #575757;
+  --cl-close-input: #575757;
+  --color-input-border: #DEDEDE;
+  --color-input-border-active:#575757;
+  --color-text: #121212;
+  --color-text-data: #9B4B4B;
+  --color-card-bg: #ffffff;
+  --line-card-before: #9B4B4B;
+  --color-border: #e0e0e0;
+  --color-text-placeholder: #9C9C9C;
+  --cl-title-responce-search: #575757;
+  --cl-sub-responce-search: #9C9C9C;
+  --bg-active-button-pagination: #1212120D;
+  --cl-arrow-button-hover-pagination: #121212;
+  --cl-arrow-button-pagination: #575757;
+  --cl-text-pages: #575757;
+  --cl-hover-button-pages: #9C9C9C;
+  --cl-bg-theme-toggle:#FCFCFC;
+  --cl-bg-theme-hover-toggle:#F3F3F3;
+
+}
+
+[data-theme='dark'] {
+  --cl-logo: #DEDEDE;
+  --color-bg: #121212;
+  --color-input-bg: #1A1818;
+   --color-input-text:#DEDEDE;
+  --cl-search-input: #DEDEDE;
+  --cl-close-input: #DEDEDE;
+  --color-input-border: #1A1818;
+   --color-input-border-active:#DEDEDE;
+  --color-text: #DEDEDE;
+  --color-text-data: #AB8956;
+  --color-card-bg: #121212;
+  --line-card-before: #AB8956;
+  --color-border: #2a2a2a;
+  --color-text-placeholder: #575757;
+  --cl-title-responce-search: #DEDEDE;
+  --cl-sub-responce-search: #9C9C9C;
+  --bg-active-button-pagination: #1A1818;
+  --cl-arrow-button-hover-pagination: #FFFFFF;
+  --cl-arrow-button-pagination: #DEDEDE;
+  --cl-text-pages: #DEDEDE;
+  --cl-hover-button-pages: #575757;
+  --cl-bg-theme-toggle:#1A1818;
+  --cl-bg-theme-hover-toggle:#1B1B1B;
+}
